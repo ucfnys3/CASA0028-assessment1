@@ -1,0 +1,2469 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-02-23T01:08:14Z",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/451152",
+        "addr:city": "London",
+        "addr:housename": "King of Prussia",
+        "addr:housenumber": "363",
+        "addr:postcode": "N3 1DH",
+        "addr:street": "Regents Park Road",
+        "amenity": "pub",
+        "cuisine": "pizza;burger",
+        "diet:gluten_free": "yes",
+        "diet:meat": "yes",
+        "diet:vegan": "yes",
+        "diet:vegetarian": "yes",
+        "fhrs:id": "1217477",
+        "food": "yes",
+        "internet_access": "wlan",
+        "name": "King of Prussia",
+        "opening_hours": "Mo-Th 12:00-23:00; Fr-Sa 12:00-24:00; Su 12:00-23:00",
+        "operator": "Mitchells & Butlers",
+        "outdoor_seating": "yes",
+        "payment:american_express": "yes",
+        "payment:contactless": "yes",
+        "payment:credit_cards": "yes",
+        "payment:debit_cards": "yes",
+        "payment:maestro": "yes",
+        "payment:mastercard": "yes",
+        "payment:visa": "yes",
+        "phone": "+44 20 81065270",
+        "smoking": "outside",
+        "toilets": "yes",
+        "toilets:access": "customers",
+        "website": "https://www.thekingfinchley.com"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1946078,
+          51.6008404
+        ]
+      },
+      "id": "node/451152"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/451154",
+        "addr:housenumber": "319",
+        "addr:street": "Regents Park Road",
+        "amenity": "pub",
+        "food": "yes",
+        "name": "The Catcher in the Rye",
+        "real_ale": "3"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.196028,
+          51.5995788
+        ]
+      },
+      "id": "node/451154"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/451271",
+        "addr:city": "London",
+        "addr:country": "GB",
+        "addr:housenumber": "749",
+        "addr:postcode": "N12 0BP",
+        "addr:street": "High Road",
+        "amenity": "pub",
+        "fhrs:id": "1800991",
+        "indoor_seating": "yes",
+        "name": "The Tally Ho",
+        "outdoor_seating": "yes",
+        "website": "https://thetallyhopub.co.uk/",
+        "wikidata": "Q24298976",
+        "wikipedia": "en:The Tally Ho, Finchley"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1765556,
+          51.6141038
+        ]
+      },
+      "id": "node/451271"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12242503",
+        "amenity": "pub",
+        "brand": "Greene King",
+        "brand:wikidata": "Q5564162",
+        "name": "Railway Bell",
+        "real_ale": "yes",
+        "toilets": "yes",
+        "toilets:access": "customers",
+        "website": "https://www.greeneking.co.uk/pubs/greater-london/railway-bell"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.0279621,
+          51.5920158
+        ]
+      },
+      "id": "node/12242503"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/15262028",
+        "addr:city": "London",
+        "addr:housenumber": "30",
+        "addr:postcode": "W2 1JQ",
+        "addr:street": "Southwick Street",
+        "ale": "yes",
+        "amenity": "pub",
+        "brand": "Hall & Woodhouse",
+        "brand:wikidata": "Q5642555",
+        "brewery": "yes",
+        "check_date": "2025-12-16",
+        "contact:facebook": "The-Monkey-Puzzle-219528061409967",
+        "contact:instagram": "monkeypuzzlepub",
+        "diet:vegetarian": "yes",
+        "email": "gary@themonkeypuzzlepub.co.uk",
+        "fhrs:id": "413057",
+        "food": "yes",
+        "indoor_seating": "yes",
+        "level": "0",
+        "name": "The Monkey Puzzle",
+        "opening_hours": "Mo-Sa 12:00-23:30; Su 12:00-22:30",
+        "operator": "Hall & Woodhouse",
+        "outdoor_seating": "yes",
+        "payment:credit_cards": "yes",
+        "payment:debit_cards": "yes",
+        "payment:mastercard": "yes",
+        "payment:visa": "yes",
+        "phone": "+44 20 7723 0143",
+        "real_fire": "no",
+        "smoking": "outside",
+        "source": "survey",
+        "toilets": "yes",
+        "toilets:access": "customers",
+        "website": "https://themonkeypuzzlepub.co.uk/",
+        "wheelchair": "limited"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1698266,
+          51.5164813
+        ]
+      },
+      "id": "node/15262028"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/18235090",
+        "addr:city": "London",
+        "addr:housenumber": "289",
+        "addr:postcode": "SW15 6SP",
+        "addr:street": "Upper Richmond Road",
+        "amenity": "pub",
+        "fhrs:id": "1782259",
+        "name": "The Arab Boy",
+        "operator": "Greene King",
+        "source:addr": "FHRS Open Data"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2266975,
+          51.4628591
+        ]
+      },
+      "id": "node/18235090"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/20821133",
+        "amenity": "pub",
+        "name": "The Union Bar",
+        "opening_hours": "\"by appointment\""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1777428,
+          51.5004234
+        ]
+      },
+      "id": "node/20821133"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/20973312",
+        "addr:city": "London",
+        "addr:housename": "Larrik",
+        "addr:housenumber": "425",
+        "addr:postcode": "SW6 4RN",
+        "addr:street": "New King's Road",
+        "amenity": "pub",
+        "dog": "yes",
+        "fhrs:id": "896680",
+        "name": "Kings Arms",
+        "operator": "Wadworth",
+        "source:addr": "FHRS Open Data",
+        "website": "https://www.kingsarms-fulham.co.uk/",
+        "wheelchair": "limited"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2100687,
+          51.4691887
+        ]
+      },
+      "id": "node/20973312"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/20973316",
+        "addr:city": "London",
+        "addr:housename": "Riverside Tower",
+        "addr:postcode": "SW6 2SU",
+        "addr:street": "The Boulevard",
+        "addr:unit": "2",
+        "amenity": "pub",
+        "fhrs:id": "346109",
+        "name": "The Waterside",
+        "outdoor_seating": "yes",
+        "source:addr": "FHRS Open Data",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1811598,
+          51.4727261
+        ]
+      },
+      "id": "node/20973316"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/21593232",
+        "addr:city": "London",
+        "addr:country": "GB",
+        "addr:housenumber": "95",
+        "addr:postcode": "WC2A 1DT",
+        "addr:street": "Chancery Lane",
+        "amenity": "pub",
+        "check_date": "2023-03-25",
+        "fhrs:id": "1619261",
+        "food": "yes",
+        "name": "The Last Judgement",
+        "start_date": "2023-05-03",
+        "was:name": "The Knights Templar",
+        "was:wikidata": "Q88965904",
+        "wheelchair": "yes",
+        "wikidata": "Q88965904"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1117428,
+          51.5153316
+        ]
+      },
+      "id": "node/21593232"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/21593236",
+        "addr:city": "London",
+        "addr:country": "GB",
+        "addr:housenumber": "12",
+        "addr:postcode": "WC2A 3HP",
+        "addr:street": "Gate Street",
+        "amenity": "pub",
+        "check_date": "2023-04-18",
+        "contact:email": "info@theshiptavern.co.uk",
+        "contact:phone": "+44 20 7405 1992",
+        "diet:vegetarian": "yes",
+        "fhrs:id": "423859",
+        "fhrs:local_authority_id": "13830",
+        "food": "yes",
+        "indoor_seating": "yes",
+        "name": "Ship Tavern",
+        "outdoor_seating": "no",
+        "real_ale": "yes",
+        "smoking": "no",
+        "wikidata": "Q7497944",
+        "wikipedia": "en:Ship Tavern, Holborn"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1191791,
+          51.5172518
+        ]
+      },
+      "id": "node/21593236"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/21686579",
+        "addr:city": "London",
+        "addr:housenumber": "17",
+        "addr:postcode": "EC4A 4AB",
+        "addr:street": "Farringdon Street",
+        "amenity": "pub",
+        "fhrs:id": "1097476",
+        "name": "White Haus",
+        "operator": "Stonegate",
+        "operator:wikidata": "Q7619176",
+        "source:addr": "FHRS Open Data",
+        "website": "https://www.thewhitehaus.co.uk/",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1043348,
+          51.5154029
+        ]
+      },
+      "id": "node/21686579"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/25471087",
+        "addr:city": "London",
+        "addr:housenumber": "39",
+        "addr:street": "Bow Street",
+        "amenity": "pub",
+        "brand": "Young's",
+        "brand:wikidata": "Q8057802",
+        "brand:wikipedia": "en:Young's",
+        "check_date": "2025-11-26",
+        "name": "Marquess of Anglesey",
+        "operator": "Young's",
+        "outdoor_seating": "roof",
+        "website": "https://www.themarquess.co.uk/",
+        "wheelchair": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1212167,
+          51.5128467
+        ]
+      },
+      "id": "node/25471087"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/25473538",
+        "addr:city": "London",
+        "addr:housenumber": "15",
+        "addr:postcode": "EC3N 4AA",
+        "addr:street": "Trinity Square",
+        "amenity": "pub",
+        "brand": "Wetherspoon",
+        "brand:wikidata": "Q6109362",
+        "check_date": "2025-06-20",
+        "dog": "no",
+        "fhrs:id": "294245",
+        "foot": "yes",
+        "name": "The Liberty Bounds",
+        "operator": "JD Weatherspoon",
+        "toilets": "yes",
+        "toilets:access": "customers",
+        "website": "https://www.jdwetherspoon.com/pubs/all-pubs/england/london/the-liberty-bounds-tower-of-london",
+        "website:menu": "https://order.jdwetherspoon.com/venue/jdw/550/menus",
+        "wikidata": "Q88965892"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.0785318,
+          51.509731
+        ]
+      },
+      "id": "node/25473538"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/25475187",
+        "addr:city": "London",
+        "addr:housenumber": "48",
+        "addr:postcode": "EC3N 2AP",
+        "addr:street": "Crutched Friars",
+        "amenity": "pub",
+        "contact:phone": "+44 207 702 1628",
+        "diet:vegan": "yes",
+        "diet:vegetarian": "yes",
+        "fhrs:authority": "City of London Corporation",
+        "fhrs:id": "294974",
+        "fhrs:local_authority_id": "PI/000019691",
+        "name": "The Cheshire Cheese",
+        "opening_hours": "Mo-Fr 11:00-23:00; Sa 12:00-22:00; Su 12:00-20:00",
+        "outdoor_seating": "no",
+        "source:addr": "FHRS Open Data",
+        "website": "https://www.greatukpubs.co.uk/cheshire-cheese-tower-hill",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.0776978,
+          51.5114165
+        ]
+      },
+      "id": "node/25475187"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/25475914",
+        "amenity": "pub",
+        "brand": "Greene King",
+        "brand:wikidata": "Q5564162",
+        "check_date": "2025-09-10",
+        "food": "yes",
+        "indoor_seating": "yes",
+        "name": "The Swan",
+        "outdoor_seating": "yes",
+        "toilets": "yes",
+        "toilets:access": "customers",
+        "website": "https://www.greeneking.co.uk/pubs/greater-london/swan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1228519,
+          51.5210917
+        ]
+      },
+      "id": "node/25475914"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/25496840",
+        "addr:city": "London",
+        "addr:housenumber": "26",
+        "addr:postcode": "EC4A 1JS",
+        "addr:street": "Furnival Street",
+        "amenity": "pub",
+        "contact:email": "hello@26furnivalstreet.com",
+        "name": "26 Furnival Street",
+        "old_name": "The Castle",
+        "phone": "+44 20 3301 7555",
+        "website": "https://www.26furnivalstreet.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1103638,
+          51.5167141
+        ]
+      },
+      "id": "node/25496840"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/25510381",
+        "addr:city": "London",
+        "addr:housenumber": "133-135",
+        "addr:postcode": "SE1 7HR",
+        "addr:street": "Westminster Bridge Road",
+        "amenity": "pub",
+        "check_date": "2025-08-23",
+        "check_date:opening_hours": "2025-08-27",
+        "contact:facebook": "CrownAndCushionLdn",
+        "contact:twitter": "CrownCushionLdn",
+        "email": "crownandcushionpub@gmail.com",
+        "fhrs:authority": "Lambeth",
+        "fhrs:id": "606768",
+        "name": "Crown & Cushion",
+        "opening_hours": "Mo-Sa 11:00-23:00; Su 11:00-22:30",
+        "phone": "+44 20 7803 0573",
+        "website": "https://www.thecrownandcushion-london.foodanddrinksites.co.uk/",
+        "wheelchair": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1139642,
+          51.4994616
+        ]
+      },
+      "id": "node/25510381"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/25523569",
+        "addr:city": "Bromley",
+        "addr:postcode": "BR2 0EY",
+        "addr:street": "Station Road",
+        "addr:suburb": "Shortlands",
+        "amenity": "pub",
+        "check_date": "2022-10-02",
+        "email": "shortlandstavern@live.co.uk",
+        "fhrs:id": "765062",
+        "name": "Shortlands Tavern",
+        "opening_hours": "12:00-23:00",
+        "payment:mastercard": "yes",
+        "payment:visa": "yes",
+        "phone": "+44 20 8466 0202",
+        "source:addr": "FHRS Open Data",
+        "website": "https://www.shortlandstavern.co.uk/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.0034181,
+          51.4053384
+        ]
+      },
+      "id": "node/25523569"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/25524219",
+        "amenity": "pub",
+        "brand": "Ember Inns",
+        "brand:wikidata": "Q116272278",
+        "contact:website": "https://www.emberinns.co.uk/nationalsearch/southeast/the-railway-hotel-west-wickham",
+        "name": "The Railway"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.0133037,
+          51.3803526
+        ]
+      },
+      "id": "node/25524219"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/25597628",
+        "addr:city": "London",
+        "addr:housenumber": "57",
+        "addr:postcode": "N1 0RJ",
+        "addr:street": "Liverpool Road",
+        "amenity": "pub",
+        "fhrs:id": "416973",
+        "indoor_seating": "yes",
+        "name": "The Angelic",
+        "outdoor_seating": "yes",
+        "source:addr": "FHRS Open Data"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1072883,
+          51.5347892
+        ]
+      },
+      "id": "node/25597628"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/25717653",
+        "addr:city": "London",
+        "addr:housenumber": "405",
+        "addr:postcode": "N4 1EU",
+        "addr:street": "Green Lanes",
+        "addr:suburb": "Harringay",
+        "air_conditioning": "no",
+        "alt_name": "Old Ale House",
+        "amenity": "pub",
+        "check_date": "2024-04-26",
+        "live_music": "no",
+        "microbrewery": "no",
+        "name": "The Old Ale Emporium",
+        "opening_hours": "Mo-Th 11:00-00:00; Fr-Sa 11:00-01:00; Su 12:00-23:00",
+        "outdoor_seating": "yes",
+        "phone": "+44 20 8348 6200",
+        "real_ale": "yes",
+        "real_fire": "no",
+        "toilets": "yes",
+        "website": "https://the-old-ale-emporium.edan.io/",
+        "wheelchair": "limited"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.0990941,
+          51.5780132
+        ]
+      },
+      "id": "node/25717653"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/25717655",
+        "addr:city": "London",
+        "addr:housename": "Public House",
+        "addr:housenumber": "359",
+        "addr:postcode": "N4 1DZ",
+        "addr:street": "Green Lanes",
+        "addr:suburb": "Hornsey",
+        "alt_name": "The Beaconfield Public House",
+        "amenity": "pub",
+        "fhrs:id": "548124",
+        "fhrs:local_authority_id": "PI/000076327",
+        "name": "The Beaconsfield"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.0987786,
+          51.5763654
+        ]
+      },
+      "id": "node/25717655"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/25729218",
+        "addr:city": "London",
+        "addr:housename": "the brockley jack",
+        "addr:housenumber": "408-410",
+        "addr:postcode": "SE4 2DH",
+        "addr:street": "Brockley Road",
+        "addr:suburb": "Crofton Park",
+        "amenity": "pub",
+        "brand": "Greene King",
+        "brand:wikidata": "Q5564162",
+        "check_date": "2024-09-15",
+        "cuisine": "international",
+        "fhrs:id": "1598737",
+        "fhrs:local_authority_id": "PI/000024249",
+        "indoor_seating": "yes",
+        "level": "0",
+        "name": "The Brockley Jack",
+        "outdoor_seating": "yes",
+        "payment:credit_cards": "yes",
+        "payment:debit_cards": "yes",
+        "payment:mastercard": "yes",
+        "payment:visa": "yes",
+        "source:addr": "FHRS Open Data",
+        "takeaway": "no",
+        "website": "https://www.greeneking.co.uk/pubs/greater-london/brockley-jack",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.038511,
+          51.4534062
+        ]
+      },
+      "id": "node/25729218"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/25744507",
+        "addr:city": "London",
+        "addr:housenumber": "156-158",
+        "addr:postcode": "NW5 2HP",
+        "addr:street": "Fortess Road",
+        "addr:suburb": "Tufnell Park",
+        "amenity": "pub",
+        "check_date": "2024-12-15",
+        "cocktails": "yes",
+        "cuisine": "pizza",
+        "diet:vegan": "yes",
+        "diet:vegetarian": "yes",
+        "fhrs:id": "653514",
+        "fhrs:local_authority_id": "79929",
+        "food": "yes",
+        "indoor_seating": "yes",
+        "level": "0;-1",
+        "live_music": "yes",
+        "name": "Aces and Eights Saloon Bar",
+        "payment:credit_cards": "yes",
+        "payment:debit_cards": "yes",
+        "real_ale": "yes",
+        "short_name": "Aces and Eights",
+        "website": "https://www.acesandeightssaloonbar.com/",
+        "wheelchair": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1383959,
+          51.5566538
+        ]
+      },
+      "id": "node/25744507"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/25746185",
+        "addr:city": "London",
+        "addr:postcode": "WC2R 3LD",
+        "amenity": "pub",
+        "fhrs:confidence_management": "10",
+        "fhrs:hygiene": "10",
+        "fhrs:id": "412472",
+        "fhrs:local_authority_id": "00842/0005/0/000",
+        "fhrs:rating": "3",
+        "fhrs:structural": "10",
+        "food": "yes",
+        "name": "The Cheshire Cheese",
+        "phone": "+44 20 7836 2347",
+        "real_ale": "yes",
+        "smoking": "no",
+        "toilets": "yes",
+        "toilets:access": "customers",
+        "wheelchair": "yes",
+        "wikidata": "Q27087707"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1131849,
+          51.5123895
+        ]
+      },
+      "id": "node/25746185"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/25894993",
+        "addr:city": "London",
+        "addr:housenumber": "472",
+        "addr:street": "Hornsey Road",
+        "amenity": "pub",
+        "name": "The Corner Flag",
+        "outdoor_seating": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1219758,
+          51.5672223
+        ]
+      },
+      "id": "node/25894993"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/26065903",
+        "addr:city": "London",
+        "addr:housenumber": "284",
+        "addr:postcode": "N4 2HY",
+        "addr:street": "Seven Sisters Road",
+        "amenity": "pub",
+        "check_date": "2025-12-10",
+        "email": "info@blackstockpub.com",
+        "name": "The BlackStock",
+        "opening_hours": "Mo-Th 14:00-24:00; Fr 14:00-24:00; Sa 00:00-02:00,11:00-24:00; Su 00:00-02:00,11:00-24:00",
+        "phone": "+44 20 7561 1337"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.104466,
+          51.5645126
+        ]
+      },
+      "id": "node/26065903"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/26197017",
+        "addr:city": "London",
+        "addr:housenumber": "125-127",
+        "addr:street": "Stroud Green Road",
+        "amenity": "pub",
+        "fhrs:id": "939857",
+        "name": "The White Lion of Mortimer"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1126397,
+          51.5693773
+        ]
+      },
+      "id": "node/26197017"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/26363049",
+        "alt_name": "The Gate Public House",
+        "amenity": "pub",
+        "name": "The Gate",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2424157,
+          51.6419852
+        ]
+      },
+      "id": "node/26363049"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/26603473",
+        "addr:city": "Uxbridge",
+        "addr:housenumber": "33",
+        "addr:postcode": "UB8 2PU",
+        "addr:street": "Villier Street",
+        "amenity": "pub",
+        "name": "The Loft",
+        "opening_hours": "Mo-Fr 15:00-23:00; Sa-Su 12:00-23:00",
+        "phone": "+44 1895 753179",
+        "website": "https://www.theloftuxbridge.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4769664,
+          51.5362244
+        ]
+      },
+      "id": "node/26603473"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/26603929",
+        "addr:city": "Uxbridge",
+        "addr:country": "GB",
+        "addr:postcode": "UB8 2NL",
+        "addr:street": "High Street",
+        "amenity": "pub",
+        "fhrs:id": "1791692",
+        "name": "The Crown",
+        "opening_hours": "Mo-Su 12:00-22:00",
+        "phone": "+44 1895 473713",
+        "wikidata": "Q16988250"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4820512,
+          51.5310186
+        ]
+      },
+      "id": "node/26603929"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/26610587",
+        "addr:city": "London",
+        "addr:housenumber": "30",
+        "addr:postcode": "NW1 7HB",
+        "addr:street": "Inverness Street",
+        "amenity": "pub",
+        "check_date": "2024-04-26",
+        "fhrs:id": "1492504",
+        "historic": "monument",
+        "name": "The Good Mixer",
+        "source:addr": "FHRS Open Data"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1446078,
+          51.5394566
+        ]
+      },
+      "id": "node/26610587"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/26610590",
+        "addr:city": "London",
+        "addr:housenumber": "265",
+        "addr:postcode": "NW1 7BU",
+        "addr:street": "Camden High Street",
+        "amenity": "pub",
+        "contact:facebook": "oxfordarms",
+        "contact:instagram": "explore/locations/227378938",
+        "contact:phone": "+44 20 7267 4945",
+        "contact:twitter": "oxfordarms",
+        "contact:website": "https://oxfordarmscamden.co.uk",
+        "fhrs:id": "423942",
+        "internet_access": "wlan",
+        "name": "The Oxford Arms",
+        "opening_hours": "Fr-Sa 12:00-02:00; Su-Th 12:00-01:00",
+        "source:addr": "FHRS Open Data",
+        "toilets": "yes",
+        "toilets:access": "customers",
+        "wheelchair": "limited"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1443341,
+          51.5405479
+        ]
+      },
+      "id": "node/26610590"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/26699558",
+        "amenity": "pub",
+        "brand": "Nicholson's",
+        "brand:wikidata": "Q113130666",
+        "check_date": "2026-01-07",
+        "food": "yes",
+        "indoor_seating": "yes",
+        "name": "The Flying Horse",
+        "old_name": "The Tottenham",
+        "opening_hours": "Mo-Sa 11:00-23:00; Su 12:00-22:30",
+        "outdoor_seating": "no",
+        "real_ale": "yes",
+        "website": "https://www.nicholsonspubs.co.uk/restaurants/london/theflyinghorseoxfordstreetlondon",
+        "wikidata": "Q16707773"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1307587,
+          51.5165109
+        ]
+      },
+      "id": "node/26699558"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/26979398",
+        "addr:city": "Uxbridge",
+        "addr:country": "GB",
+        "addr:housenumber": "54",
+        "addr:postcode": "UB8 1AB",
+        "addr:street": "Windsor Street",
+        "amenity": "pub",
+        "brand": "Greene King",
+        "brand:wikidata": "Q5564162",
+        "fhrs:id": "1786278",
+        "name": "Queen's Head",
+        "phone": "+44 1895 258750",
+        "website": "https://www.greeneking-pubs.co.uk/pubs/middlesex/queens-head/",
+        "wikidata": "Q17018369"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4799811,
+          51.5459392
+        ]
+      },
+      "id": "node/26979398"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/26979399",
+        "addr:city": "Uxbridge",
+        "addr:country": "GB",
+        "addr:housenumber": "8,9",
+        "addr:postcode": "UB8 1AB",
+        "addr:street": "Windsor Street",
+        "amenity": "pub",
+        "fhrs:id": "519912",
+        "name": "The Metropolitan",
+        "opening_hours": "Mo-Fr 10:00-22:00; Sa-Su 12:00-22:00",
+        "operator": "Stonegate",
+        "operator:wikidata": "Q7619176",
+        "phone": "+44 1895 230031",
+        "website": "https://www.greatukpubs.co.uk/metropolitan-tavern-uxbridge"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.480097,
+          51.5454653
+        ]
+      },
+      "id": "node/26979399"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/26979400",
+        "addr:city": "Uxbridge",
+        "addr:country": "GB",
+        "addr:housenumber": "49",
+        "addr:postcode": "UB8 1AB",
+        "addr:street": "Windsor Street",
+        "amenity": "pub",
+        "brand": "Greene King",
+        "brand:wikidata": "Q5564162",
+        "fhrs:id": "519920",
+        "name": "The Fig Tree",
+        "opening_hours": "Mo-Th 11:00-23:00; Fr-Sa 11:00-01:00; Su 12:00-23:00",
+        "phone": "+44 1895 257932",
+        "website": "https://www.greeneking-pubs.co.uk/pubs/middlesex/fig-tree/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4802997,
+          51.5455668
+        ]
+      },
+      "id": "node/26979400"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/26979401",
+        "amenity": "pub",
+        "fhrs:id": "519877;1665203;1760843",
+        "name": "Whelans",
+        "toilets": "yes",
+        "toilets:access": "customers",
+        "wikidata": "Q26354638"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4806061,
+          51.5476493
+        ]
+      },
+      "id": "node/26979401"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/26979403",
+        "amenity": "pub",
+        "brand": "Greene King",
+        "brand:wikidata": "Q5564162",
+        "fhrs:id": "519874",
+        "name": "The Three Tuns",
+        "website": "https://www.greeneking.co.uk/pubs/middlesex/three-tuns",
+        "wikidata": "Q17022824"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4788813,
+          51.5456282
+        ]
+      },
+      "id": "node/26979403"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/26980235",
+        "amenity": "pub",
+        "name": "The Wonder",
+        "opening_hours": "Mo-Th 11:00-23:00; Su 12:00-23:00; Fr,Sa 11:00-24:00",
+        "wikidata": "Q60135745",
+        "wikipedia": "en:The Wonder (pub)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.0854123,
+          51.6630788
+        ]
+      },
+      "id": "node/26980235"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/26982478",
+        "addr:postcode": "EN2 9HE",
+        "amenity": "pub",
+        "name": "The Pied Bull",
+        "wikidata": "Q26350046"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.0593586,
+          51.6781721
+        ]
+      },
+      "id": "node/26982478"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/26982535",
+        "amenity": "pub",
+        "name": "The King and Tinker",
+        "toilets": "yes",
+        "toilets:access": "customers",
+        "wikidata": "Q26484378"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.0770974,
+          51.6813611
+        ]
+      },
+      "id": "node/26982535"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/26992533",
+        "addr:city": "London",
+        "addr:housenumber": "73",
+        "addr:postcode": "SE23 1EX",
+        "addr:street": "Bovill Road",
+        "amenity": "pub",
+        "fhrs:id": "1636302",
+        "name": "General Napier"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.044651,
+          51.4455382
+        ]
+      },
+      "id": "node/26992533"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/26992933",
+        "addr:city": "London",
+        "addr:housename": "St Germains Hotel",
+        "addr:housenumber": "1",
+        "addr:postcode": "SE23 1RH",
+        "addr:street": "St Germans Road",
+        "amenity": "pub",
+        "brewery": "yes",
+        "check_date": "2023-06-17",
+        "contact:instagram": "thehonoroakpub",
+        "diet:vegan": "yes",
+        "diet:vegetarian": "yes",
+        "email": "hello@honoroak.pub",
+        "fhrs:id": "1599832",
+        "level": "0",
+        "lgbtq": "welcome",
+        "name": "The Honor Oak",
+        "opening_hours": "Su-Th 12:00-23:00; Fr-Sa 12:00-25:00",
+        "opening_hours:kitchen": "Mo-Sa 12:00-22:00",
+        "outdoor_seating": "yes",
+        "payment:credit_cards": "yes",
+        "payment:debit_cards": "yes",
+        "payment:mastercard": "yes",
+        "payment:visa": "yes",
+        "smoking": "outside",
+        "source": "survey",
+        "toilets": "yes",
+        "website": "https://www.honoroak.pub/",
+        "website:menu": "https://www.honoroak.pub/menu",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.0422998,
+          51.4432329
+        ]
+      },
+      "id": "node/26992933"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/27017235",
+        "addr:city": "London",
+        "addr:housenumber": "21",
+        "addr:street": "Balcombe Street",
+        "amenity": "pub",
+        "check_date": "2025-04-28",
+        "name": "Sir John Balcombe",
+        "toilets": "yes",
+        "toilets:access": "customers"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1618602,
+          51.5234117
+        ]
+      },
+      "id": "node/27017235"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/27245287",
+        "addr:city": "Richmond",
+        "addr:housenumber": "121-123",
+        "addr:postcode": "TW9 2PN",
+        "addr:street": "Kew Road",
+        "amenity": "pub",
+        "check_date:opening_hours": "2023-05-28",
+        "fhrs:id": "1574771",
+        "indoor_seating": "yes",
+        "name": "The Shaftesbury Arms",
+        "opening_hours:signed": "no",
+        "outdoor_seating": "no",
+        "source:addr": "FHRS Open Data",
+        "source:name": "FHRS Open Data"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.299238,
+          51.465564
+        ]
+      },
+      "id": "node/27245287"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/27348824",
+        "amenity": "pub",
+        "name": "Rose and Crown",
+        "opening_hours": "Mo-Sa 12:00-23:00; Su 12:00-22:30",
+        "operator": "British Waterways/Scottish",
+        "toilets": "yes",
+        "toilets:access": "customers",
+        "wikidata": "Q26352471"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.083777,
+          51.671207
+        ]
+      },
+      "id": "node/27348824"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/27349206",
+        "amenity": "pub",
+        "name": "Cricketers Arms",
+        "opening_hours:signed": "no",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.0874147,
+          51.656505
+        ]
+      },
+      "id": "node/27349206"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/27364392",
+        "amenity": "pub",
+        "check_date": "2024-10-14",
+        "name": "No.8 Seven Sisters",
+        "toilets": "yes",
+        "toilets:access": "customers"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.0819029,
+          51.5783635
+        ]
+      },
+      "id": "node/27364392"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/27408323",
+        "addr:city": "London",
+        "addr:housenumber": "24-25",
+        "addr:postcode": "W5 5DB",
+        "addr:street": "High Street",
+        "amenity": "pub",
+        "check_date": "2025-10-03",
+        "fhrs:id": "1032609",
+        "food": "yes",
+        "name": "The Drapers Arms",
+        "source:addr": "FHRS Open Data"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3051555,
+          51.5116826
+        ]
+      },
+      "id": "node/27408323"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/27411557",
+        "amenity": "pub",
+        "description": "formely 'The Pink Chameleon'",
+        "name": "North Nineteen",
+        "opening_hours": "Mo-Th 16:00-12:00, Fr 16:00-01:00",
+        "toilets": "yes",
+        "toilets:access": "customers",
+        "wheelchair": "limited"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1217505,
+          51.5646374
+        ]
+      },
+      "id": "node/27411557"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/27475739",
+        "amenity": "pub",
+        "beer_garden": "yes",
+        "check_date": "2025-10-03",
+        "level": "0",
+        "name": "The Grove",
+        "outdoor_seating": "yes",
+        "real_ale": "yes",
+        "toilets": "yes",
+        "toilets:access": "customers"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3052313,
+          51.5102956
+        ]
+      },
+      "id": "node/27475739"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/27475983",
+        "amenity": "pub",
+        "brand": "Fuller's",
+        "brand:wikidata": "Q5253950",
+        "check_date": "2025-09-13",
+        "name": "The Red Lion",
+        "outdoor_seating": "yes",
+        "website": "https://www.theredlionw5.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3050181,
+          51.5080196
+        ]
+      },
+      "id": "node/27475983"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/27476034",
+        "addr:city": "London",
+        "addr:housename": "The Castle",
+        "addr:housenumber": "36",
+        "addr:postcode": "W5 5EU",
+        "addr:street": "St Marys Road",
+        "addr:suburb": "Ealing",
+        "amenity": "pub",
+        "beer_garden": "yes",
+        "brand": "Fuller's",
+        "brand:wikidata": "Q5253950",
+        "check_date": "2025-09-13",
+        "fhrs:id": "1032681",
+        "name": "The Castle Inn",
+        "source:addr": "FHRS Open Data",
+        "website": "https://www.castleealing.co.uk/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3053344,
+          51.5061889
+        ]
+      },
+      "id": "node/27476034"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/27476983",
+        "amenity": "pub",
+        "check_date": "2025-10-03",
+        "name": "The Shanakee",
+        "toilets": "yes",
+        "toilets:access": "customers",
+        "wheelchair": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.302661,
+          51.5148399
+        ]
+      },
+      "id": "node/27476983"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/27476990",
+        "amenity": "pub",
+        "check_date": "2025-12-13",
+        "food": "yes",
+        "level": "0",
+        "name": "The North Star",
+        "note": "Great Young Pub",
+        "wheelchair": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3018562,
+          51.5138717
+        ]
+      },
+      "id": "node/27476990"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/27477157",
+        "addr:city": "London",
+        "addr:housenumber": "41",
+        "addr:postcode": "W5 2HZ",
+        "addr:street": "Haven Lane",
+        "ale": "yes",
+        "amenity": "pub",
+        "brand": "Fuller's",
+        "brand:wikidata": "Q5253950",
+        "email": "wheatsheaf@fullers.co.uk",
+        "fhrs:id": "1032516",
+        "fixme:place": "Ealing",
+        "name": "The Wheatsheaf",
+        "operator": "Fuller's",
+        "phone": "+44 20 8997 5240",
+        "source:addr": "FHRS Open Data",
+        "website": "https://wheatsheaf-ealing.co.uk/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.299932,
+          51.5169211
+        ]
+      },
+      "id": "node/27477157"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/27477159",
+        "addr:city": "London",
+        "addr:housename": "Haven Arms",
+        "addr:housenumber": "33",
+        "addr:postcode": "W5 2HZ",
+        "addr:street": "Haven Lane",
+        "amenity": "pub",
+        "facebook": "Havenarms",
+        "fhrs:id": "1033730",
+        "fixme:place": "Ealing",
+        "name": "The Haven Arms",
+        "phone": "+44 20 8997 0378",
+        "source:addr": "FHRS Open Data",
+        "toilets": "yes",
+        "toilets:access": "customers",
+        "twitter": "HavenArms",
+        "website": "http://www.thehavenarms.co.uk/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3000951,
+          51.5168303
+        ]
+      },
+      "id": "node/27477159"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/27512718",
+        "addr:city": "London",
+        "addr:housenumber": "114",
+        "addr:postcode": "SW10 0RJ",
+        "addr:street": "Lots Road",
+        "amenity": "pub",
+        "contact:facebook": "https://www.facebook.com/lotsroadpub/",
+        "contact:instagram": "lotsroadpub",
+        "contact:twitter": "lotsroadpub",
+        "fhrs:id": "333732",
+        "internet_access": "wlan",
+        "internet_access:fee": "no",
+        "name": "Lots Road",
+        "opening_hours": "Mo-Sa 12:00-23:00; Su 12:00-22:00",
+        "phone": "+44 20 7352 6645",
+        "website": "https://lotsroadchelsea.co.uk/",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1833426,
+          51.4776729
+        ]
+      },
+      "id": "node/27512718"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/27718642",
+        "addr:city": "London",
+        "addr:housenumber": "6",
+        "addr:postcode": "SW1X 8HT",
+        "addr:street": "Belgrave Mews West",
+        "amenity": "pub",
+        "brand": "Fuller's",
+        "brand:wikidata": "Q5253950",
+        "fhrs:confidence_management": "0",
+        "fhrs:hygiene": "0",
+        "fhrs:id": "427688",
+        "fhrs:local_authority_id": "00010/0006/0/000",
+        "fhrs:rating": "5",
+        "fhrs:structural": "5",
+        "name": "The Star Tavern",
+        "opening_hours": "Mo-Fr 11:00-23:00; Sa 12:00-23:00; Su 12:00-22:30",
+        "operator": "Fuller's",
+        "real_ale": "yes",
+        "source:addr": "FSA Food Hygiene Ratings Database",
+        "source:postcode": "FSA Food Hygiene Ratings Database",
+        "website": "https://www.star-tavern-belgravia.co.uk/",
+        "wheelchair": "no",
+        "wikidata": "Q17021189"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.155855,
+          51.4984423
+        ]
+      },
+      "id": "node/27718642"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/29039088",
+        "addr:city": "London",
+        "addr:postcode": "WC1N 3AR",
+        "amenity": "pub",
+        "indoor_seating": "yes",
+        "name": "The Queen's Larder",
+        "outdoor_seating": "yes",
+        "smoking": "no",
+        "source:addr:postcode": "code-point_open",
+        "wheelchair": "limited",
+        "wikidata": "Q26432040"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1225308,
+          51.5212273
+        ]
+      },
+      "id": "node/29039088"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/30483366",
+        "addr:city": "Kingston upon Thames",
+        "addr:housenumber": "19",
+        "addr:postcode": "KT2 6AP",
+        "addr:street": "New Road",
+        "amenity": "pub",
+        "fhrs:id": "1385865",
+        "name": "The Park Tavern",
+        "source:addr": "FHRS Open Data",
+        "toilets": "yes",
+        "toilets:access": "customers"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2875532,
+          51.4195033
+        ]
+      },
+      "id": "node/30483366"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/30512931",
+        "addr:city": "Kingston upon Thames",
+        "addr:housename": "The Cardinal",
+        "addr:housenumber": "174",
+        "addr:postcode": "KT2 5QG",
+        "addr:street": "Tudor Drive",
+        "amenity": "pub",
+        "fhrs:id": "1385385",
+        "name": "The Cardinal",
+        "opening_hours": "Tu-Th 17:30-10:30, Fr 12:30-23:30, Sa 12:30-11:30, Su 12:30-21:00",
+        "source:addr": "FHRS Open Data",
+        "toilets": "yes",
+        "toilets:access": "customers"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2982274,
+          51.4265543
+        ]
+      },
+      "id": "node/30512931"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/30585304",
+        "amenity": "pub",
+        "food": "yes",
+        "name": "The Bayswater Arms",
+        "operator": "Taylor Walker",
+        "real_ale": "4 (some/most from Greene King?)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.187786,
+          51.5126423
+        ]
+      },
+      "id": "node/30585304"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/30592674",
+        "addr:city": "London",
+        "addr:housenumber": "11",
+        "addr:street": "Pembridge Road",
+        "ale": "yes",
+        "amenity": "pub",
+        "floor": "0",
+        "food": "yes",
+        "name": "Prince Albert",
+        "real_ale": "yes",
+        "toilets": "yes",
+        "toilets:access": "customers",
+        "toilets:wheelchair": "yes",
+        "website": "https://www.the-prince-albert.co.uk/",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1975022,
+          51.5095361
+        ]
+      },
+      "id": "node/30592674"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/30669338",
+        "addr:city": "Richmond",
+        "addr:postcode": "TW10 6UY",
+        "addr:street": "Petersham Road",
+        "amenity": "pub",
+        "fhrs:id": "1616383",
+        "name": "The Rose of York",
+        "source:addr": "FHRS Open Data",
+        "source:addr:postcode": "FHRS",
+        "toilets": "yes",
+        "toilets:access": "customers"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3002861,
+          51.4505854
+        ]
+      },
+      "id": "node/30669338"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/30793153",
+        "addr:city": "London",
+        "addr:housenumber": "504",
+        "addr:postcode": "N7 6JA",
+        "addr:street": "Holloway Road",
+        "amenity": "pub",
+        "indoor_seating": "yes",
+        "name": "Tommy Flynns",
+        "outdoor_seating": "yes",
+        "phone": "+442072722066",
+        "toilets": "yes",
+        "toilets:access": "customers"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1206516,
+          51.5589274
+        ]
+      },
+      "id": "node/30793153"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/31247045",
+        "addr:city": "Harrow",
+        "addr:country": "GB",
+        "addr:housenumber": "320",
+        "addr:postcode": "HA2 8EE",
+        "addr:street": "Northolt Road",
+        "amenity": "pub",
+        "cuisine": "irish",
+        "facebook": "https://www.facebook.com/shawl.harrow",
+        "fhrs:id": "657937",
+        "indoor_seating": "yes",
+        "name": "The Shawl",
+        "outdoor_seating": "yes",
+        "source:addr": "FHRS Open Data",
+        "start_date": "1983"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3560203,
+          51.5628777
+        ]
+      },
+      "id": "node/31247045"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/31247069",
+        "addr:city": "Harrow",
+        "addr:housenumber": "1",
+        "addr:postcode": "HA2 0JY",
+        "addr:street": "Roxeth Hill",
+        "amenity": "pub",
+        "check_date": "2022-11-20",
+        "contact:facebook": "https://www.facebook.com/Salt-Bar-Harrow-1577939959144871",
+        "contact:twitter": "https://twitter.com/SaltbarHarrow",
+        "cuisine": "indian",
+        "fhrs:id": "816586",
+        "food": "yes",
+        "name": "Salt Bar",
+        "old_name": "The Half Moon",
+        "outdoor_seating": "yes",
+        "smoking": "outside",
+        "source:addr": "FHRS Open Data",
+        "wheelchair": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3464574,
+          51.5694406
+        ]
+      },
+      "id": "node/31247069"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/31275782",
+        "amenity": "pub",
+        "name": "The Lord Palmerston"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1619811,
+          51.3689042
+        ]
+      },
+      "id": "node/31275782"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/31472797",
+        "addr:city": "Wembley",
+        "addr:housenumber": "789",
+        "addr:postcode": "HA0 2LP",
+        "addr:street": "Harrow Road",
+        "amenity": "pub",
+        "fhrs:id": "531827",
+        "name": "The Swan",
+        "source:addr": "FHRS Open Data"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.316774,
+          51.5556251
+        ]
+      },
+      "id": "node/31472797"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/33077538",
+        "amenity": "pub",
+        "name": "Duke of Cambridge"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3552674,
+          51.4714994
+        ]
+      },
+      "id": "node/33077538"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/33077565",
+        "amenity": "pub",
+        "created_by": "JOSM",
+        "name": "Duke of York"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3866606,
+          51.4675133
+        ]
+      },
+      "id": "node/33077565"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/33101954",
+        "amenity": "pub",
+        "created_by": "Potlatch 0.4a",
+        "name": "Turnpike House"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.0719505,
+          51.5749285
+        ]
+      },
+      "id": "node/33101954"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/33116988",
+        "amenity": "pub",
+        "created_by": "JOSM",
+        "name": "The Black Horse"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3628656,
+          51.4778706
+        ]
+      },
+      "id": "node/33116988"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/33497682",
+        "addr:city": "Sutton",
+        "addr:housenumber": "32",
+        "addr:postcode": "SM1 4QP",
+        "addr:street": "Lower Road",
+        "amenity": "pub",
+        "fhrs:authority": "Sutton",
+        "fhrs:id": "584427",
+        "name": "Lord Nelson",
+        "source": "survey;https://ratings.food.gov.uk/OpenDataFiles/FHRS529en-GB.xml",
+        "source:addr": "FHRS Open Data",
+        "wheelchair": "limited"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.184308,
+          51.3654748
+        ]
+      },
+      "id": "node/33497682"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/33583650",
+        "addr:housenumber": "4",
+        "addr:postcode": "SM5 2HU",
+        "addr:street": "North Street",
+        "amenity": "pub",
+        "name": "The Sun",
+        "opening_hours": "Mo-Th 12:00-23:00; Fr-Sa 12:00-24:00; Su 12:00-22:30",
+        "phone": "+44 20 8773 4549",
+        "toilets": "yes",
+        "toilets:access": "customers",
+        "website": "http://www.thesuncarshalton.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1641978,
+          51.367124
+        ]
+      },
+      "id": "node/33583650"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/33665778",
+        "addr:city": "Wallington",
+        "addr:housename": "Wallington Corner",
+        "addr:postcode": "SM6 7HX",
+        "amenity": "pub",
+        "fhrs:authority": "Sutton",
+        "fhrs:id": "934406",
+        "name": "Rose & Crown",
+        "source": "survey;fhrs",
+        "survey:date": "2018-11-18"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1551403,
+          51.3685885
+        ]
+      },
+      "id": "node/33665778"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/34190586",
+        "amenity": "pub",
+        "name": "The Woodlands Tavern",
+        "toilets": "yes",
+        "toilets:access": "customers"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3376386,
+          51.4729787
+        ]
+      },
+      "id": "node/34190586"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/34190682",
+        "amenity": "pub",
+        "brand": "Fuller's",
+        "brand:wikidata": "Q5253950",
+        "name": "The Swan Inn",
+        "toilets": "yes",
+        "toilets:access": "customers",
+        "website": "https://www.swaninnisleworth.co.uk/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3241118,
+          51.4689419
+        ]
+      },
+      "id": "node/34190682"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/34190721",
+        "amenity": "pub",
+        "created_by": "JOSM",
+        "name": "The Red Lion"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3338701,
+          51.4735028
+        ]
+      },
+      "id": "node/34190721"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/36217541",
+        "addr:housenumber": "326",
+        "addr:street": "Eastcote Lane",
+        "amenity": "pub",
+        "fhrs:id": "276647",
+        "name": "The Horseshoe Bar",
+        "toilets": "yes",
+        "toilets:access": "customers"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3727312,
+          51.561967
+        ]
+      },
+      "id": "node/36217541"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/36314175",
+        "amenity": "pub",
+        "name": "Coach & Horses",
+        "toilets": "yes",
+        "toilets:access": "customers"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1623319,
+          51.3650377
+        ]
+      },
+      "id": "node/36314175"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/36487478",
+        "amenity": "pub",
+        "beer_garden": "yes",
+        "brand": "Fuller's",
+        "brand:wikidata": "Q5253950",
+        "name": "Hare and Hounds",
+        "toilets": "yes",
+        "toilets:access": "customers",
+        "website": "https://www.hareandhoundsosterley.co.uk/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3393015,
+          51.4916527
+        ]
+      },
+      "id": "node/36487478"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/36585191",
+        "amenity": "pub",
+        "internet_access": "wlan",
+        "internet_access:fee": "no",
+        "name": "The Woodman",
+        "wikidata": "Q26318736"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1625787,
+          51.3650042
+        ]
+      },
+      "id": "node/36585191"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/36685542",
+        "amenity": "pub",
+        "brand": "Fuller's",
+        "brand:wikidata": "Q5253950",
+        "name": "The Royal Oak",
+        "website": "https://www.royaloakisleworth.co.uk/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3408452,
+          51.4669866
+        ]
+      },
+      "id": "node/36685542"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/36868088",
+        "amenity": "pub",
+        "created_by": "Potlatch 0.8c",
+        "name": "The Railway"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2162302,
+          51.3562255
+        ]
+      },
+      "id": "node/36868088"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/36869280",
+        "amenity": "pub",
+        "name": "The Grumpy Mole",
+        "toilets": "yes",
+        "toilets:access": "customers"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2222369,
+          51.3556652
+        ]
+      },
+      "id": "node/36869280"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/36989169",
+        "amenity": "pub",
+        "name": "The Harrow",
+        "operator": "Stonegate",
+        "operator:wikidata": "Q7619176",
+        "website": "https://www.crafted-social.co.uk/harrow-cheam"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2157505,
+          51.3576314
+        ]
+      },
+      "id": "node/36989169"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/37124435",
+        "addr:city": "Carshalton",
+        "addr:housenumber": "47",
+        "addr:postcode": "SM5 2HG",
+        "addr:street": "North Street",
+        "amenity": "pub",
+        "brand": "Fuller's",
+        "brand:wikidata": "Q5253950",
+        "fhrs:authority": "Sutton",
+        "fhrs:id": "570943",
+        "name": "The Railway Tavern",
+        "source": "survey;code-point open;fhrs",
+        "website": "https://www.railwaytaverncarshalton.co.uk/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1658625,
+          51.3693298
+        ]
+      },
+      "id": "node/37124435"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/37155037",
+        "addr:city": "Sutton",
+        "addr:postcode": "SM1 3AS",
+        "addr:street": "Erskine Road",
+        "amenity": "pub",
+        "brand": "Greene King",
+        "brand:wikidata": "Q5564162",
+        "fhrs:authority": "Sutton",
+        "fhrs:id": "539497",
+        "name": "The Butterchurn",
+        "source": "survey;https://ratings.food.gov.uk/OpenDataFiles/FHRS529en-GB.xml",
+        "toilets": "yes",
+        "toilets:access": "customers",
+        "website": "https://www.greeneking.co.uk/pubs/surrey/butterchurn"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1802281,
+          51.369505
+        ]
+      },
+      "id": "node/37155037"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/39601041",
+        "addr:city": "Croydon",
+        "addr:housenumber": "27",
+        "addr:postcode": "CR0 4TG",
+        "addr:street": "Beddington Lane",
+        "amenity": "pub",
+        "name": "Harvest Home"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1316804,
+          51.3723143
+        ]
+      },
+      "id": "node/39601041"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/39663028",
+        "addr:city": "London",
+        "addr:housenumber": "131",
+        "addr:postcode": "SW19 1DE",
+        "addr:street": "Merton High Street",
+        "amenity": "pub",
+        "fhrs:id": "764063",
+        "name": "Horse & Groom",
+        "operator": "Stonegate",
+        "operator:wikidata": "Q7619176",
+        "website": "https://www.craftunionpubs.com/horse-and-groom-wimbledon"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1917749,
+          51.4155329
+        ]
+      },
+      "id": "node/39663028"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/39741897",
+        "addr:city": "London",
+        "addr:housenumber": "78",
+        "addr:postcode": "SW19 1BN",
+        "addr:street": "Norman Road",
+        "amenity": "pub",
+        "beer_garden": "yes",
+        "fhrs:id": "764050",
+        "name": "The Sultan",
+        "real_ale": "yes",
+        "toilets": "yes",
+        "toilets:access": "customers"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1853025,
+          51.4185272
+        ]
+      },
+      "id": "node/39741897"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/40175772",
+        "addr:city": "Sutton",
+        "addr:housenumber": "53",
+        "addr:postcode": "SM1 4LG",
+        "addr:street": "Carshalton Road",
+        "amenity": "pub",
+        "fhrs:authority": "Sutton",
+        "fhrs:id": "539499",
+        "name": "The Nightingale",
+        "old_name": "Jenny Lind",
+        "source:addr": "FHRS Open Data",
+        "source:old_name": "visit",
+        "wheelchair": "limited"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1852127,
+          51.3627599
+        ]
+      },
+      "id": "node/40175772"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/41027353",
+        "amenity": "pub",
+        "name": "The King Harold"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.2351305,
+          51.5940913
+        ]
+      },
+      "id": "node/41027353"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/46714849",
+        "addr:city": "London",
+        "addr:housenumber": "55",
+        "addr:postcode": "N1 3DS",
+        "addr:street": "Baring Street",
+        "amenity": "pub",
+        "name": "The Baring Arms",
+        "outdoor_seating": "yes",
+        "smoking": "outside",
+        "source": "survey",
+        "toilets": "yes",
+        "toilets:access": "customers"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.0884773,
+          51.537057
+        ]
+      },
+      "id": "node/46714849"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/48928595",
+        "addr:city": "London",
+        "addr:housenumber": "176",
+        "addr:postcode": "E1 1BJ",
+        "addr:street": "Whitechapel Road",
+        "amenity": "pub",
+        "fhrs:id": "42234",
+        "fhrs:name": "LHT Urban Bar",
+        "internet_access": "wlan",
+        "name": "London Hospital Tavern",
+        "payment:american_express": "no",
+        "payment:cash": "yes",
+        "payment:mastercard": "yes",
+        "payment:visa": "yes",
+        "payment:visa_debit": "yes",
+        "source:addr": "FHRS Open Data",
+        "toilets": "yes",
+        "toilets:access": "customers",
+        "toilets:wheelchair": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.0589373,
+          51.5190934
+        ]
+      },
+      "id": "node/48928595"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/49300405",
+        "addr:city": "London",
+        "addr:housenumber": "90",
+        "addr:postcode": "SW6 3LF",
+        "addr:street": "Fulham High Street",
+        "amenity": "pub",
+        "fhrs:id": "344964",
+        "name": "The Temperance",
+        "operator": "Stonegate",
+        "operator:wikidata": "Q7619176",
+        "source:addr": "FHRS Open Data",
+        "website": "https://www.crafted-social.co.uk/temperance-fulham",
+        "wikidata": "Q15979548",
+        "wikipedia": "en:Temperance Billiard Hall, Fulham"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2104963,
+          51.4693971
+        ]
+      },
+      "id": "node/49300405"
+    }
+  ]
+}
